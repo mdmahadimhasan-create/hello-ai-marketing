@@ -3,11 +3,11 @@ const http = require('http');
 const fs = require('fs');
 const path = require('path');
 
-const cfg = require('./lib/config');
-const db = require('./lib/store');
-const auth = require('./lib/auth');
-const sec = require('./lib/security');
-const v = require('./lib/validate');
+const cfg = require('.//lib/config');
+const db = require('.//lib/store');
+const auth = require('.//lib/auth');
+const sec = require('.//lib/security');
+const v = require('.//lib/validate');
 
 db.init();
 
