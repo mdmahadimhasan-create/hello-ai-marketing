@@ -1,0 +1,16 @@
+{
+  "name": "hello-ai-marketing",
+  "version": "0.1.0",
+  "description": "Hello AI Marketing - AI assistant and workspace for online businesses (prototype)",
+  "private": true,
+  "main": "server.js",
+  "scripts": {
+    "start": "node server.js",
+    "dev": "node --watch server.js",
+    "check": "node --check server.js && node --check public/js/app.js && node --check public/sw.js"
+  },
+  "engines": {
+    "node": ">=18"
+  },
+  "license": "UNLICENSED"
+}
